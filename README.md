@@ -41,18 +41,16 @@ After installation, Moonlight will appear under `Recent Apps` on your Samsung Sm
 
 #### **Prerequisites**
 
-You'll need:
+You'll need Docker, running, with resource-intensive applications closed:
 
-- Windows Subsystem for Linux (WSL 2) — [Installation Guide](https://learn.microsoft.com/en-us/windows/wsl/install-manual)
-- Docker Desktop — [Installation Guide](https://docs.docker.com/desktop/)
-  Ensure Docker Desktop is running and close any resource-intensive applications.
-
-On macOS or Linux, skip WSL and use Docker Desktop, OrbStack or Docker Engine.
+- **Windows:** Windows Subsystem for Linux (WSL 2) — [Installation Guide](https://learn.microsoft.com/en-us/windows/wsl/install-manual) — and Docker Desktop — [Installation Guide](https://docs.docker.com/desktop/)
+- **macOS:** Docker Desktop or [OrbStack](https://orbstack.dev/) (no WSL needed)
+- **Linux:** Docker Engine — [Installation Guide](https://docs.docker.com/engine/install/) — or Docker Desktop (no WSL needed)
 
 #### **Installation**
 
 1. **Launch Docker Image**:
-   - Run in Windows PowerShell:
+   - Run in a terminal (Windows PowerShell on Windows, Terminal on macOS, a shell on Linux):
      ```
      docker run -it --rm ghcr.io/oneliberty/moonlight-chrome-tizen:samsung_wasm
      ```
